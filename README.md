@@ -1,71 +1,142 @@
-# S-09: Online Misinformation Awareness Campaign for Young Adults
+ S-09: Online Misinformation Awareness Campaign for Young Adults
 
-## Social Challenge
-**Misinformation — health myths, fake news, manipulated media — spreads rapidly through WhatsApp and social media among young adults, causing real-world harm (vaccine hesitancy, communal tension, financial scams).**
+📖 Project Overview
 
-## Background
-Media literacy in the digital era is crucial. A combination of awareness campaigns and interactive workshops helps build the necessary critical thinking skills for young adults to verify information before sharing.
+This project focuses on addressing the growing issue of **online misinformation** among young adults (18–25 years). With the rapid spread of fake news, health myths, and manipulated media through platforms like WhatsApp and social media, this initiative aims to build **media literacy and critical thinking skills**.
 
-## Project Objectives
-1. Assess baseline media literacy and misinformation susceptibility in the target group
-2. Design a multi-format misinformation awareness campaign (digital + offline)
-3. Conduct workshops on fact-checking tools and critical media evaluation
-4. Create an open-access fact-checking resource guide
-5. Partner with student media clubs or journalism programs
-6. Measure improvement in information verification behavior post-campaign
+ 🎯 Objectives
 
-## Stakeholders
-| Stakeholder | Role |
-| :--- | :--- |
-| University students (18-25) | Primary audience |
-| Local college youth | Secondary audience |
-| Student journalism / media clubs | Content and distribution partner |
-| Faculty media/communication department | Advisor |
-| Fact-checking organizations (Boom, Alt News) | Content validation partner |
+* Assess baseline awareness and susceptibility to misinformation
+* Design and execute a **multi-format awareness campaign**
+* Conduct **interactive workshops on fact-checking tools**
+* Develop an **open-access fact-checking resource guide**
+* Measure improvement in verification behavior post-campaign
 
-## Requirements
-- **Research**: Review misinformation typology (satire, fabrication, manipulated content); study existing media literacy frameworks (SIFT, CRAAP, UNESCO MIL).
-- **Survey**: Misinformation susceptibility scale; fact-checking behavior frequency; platform usage habits; post-campaign same instrument.
-- **Execution**: Campaign (posters, reels, WhatsApp stickers), 2 workshops (fact-checking tools: Reverse Image Search, Snopes, BOOM), resource guide creation.
-- **Documentation**: Survey data, campaign reach metrics (social media analytics), workshop attendance, resource guide.
+ 👥 Target Audience
 
-## Implementation Plan
-| Week | Activity |
-| :--- | :--- |
-| 1 | Literature review, survey design, stakeholder meetings |
-| 2 | Baseline survey; campaign content creation |
-| 3 | Campaign launch (social media + campus); Workshop 1 (fact-checking tools) |
-| 4 | Workshop 2 (deepfake detection, WhatsApp misinformation); community sessions |
-| 5 | Resource guide publication; peer multiplier training (10 students) |
-| 6 | Post-survey, campaign analytics analysis, final report |
+* **Primary:** University students (18–25 years)
+* **Secondary:** Local college youth
 
-## Impact Metrics
-| Metric | Target |
-| :--- | :--- |
-| Campaign reach (social media + campus) | ≥ 1,000 impressions |
-| Workshop participants | ≥ 100 |
-| Misinformation susceptibility score reduction | Measurable decrease |
-| Fact-checking behavior adoption (survey) | ≥ 40% positive shift |
-| Peer multipliers trained | ≥ 10 |
+ 🤝 Stakeholders
 
-## Expected Deliverables
-- [ ] Baseline + endline survey analysis
-- [ ] Campaign materials (posters, reels, WhatsApp content)
-- [ ] Workshop facilitation guides
-- [ ] Fact-checking resource guide (digital, open-access)
-- [ ] Social media analytics report
-- [ ] Final impact report
+* Student media/journalism clubs (content & outreach)
+* Faculty (guidance & supervision)
+* Fact-checking organizations (content validation)
 
-## Evaluation Criteria
-| Criterion | Marks |
-| :--- | :--- |
-| Campaign Reach & Engagement | 25 |
-| Survey Quality & Behavior Change | 25 |
-| Workshop Content Quality | 20 |
-| Resource Guide Usability | 15 |
-| Documentation & Presentation | 15 |
+ 🛠️ Project Components
 
-## Bonus Impact Opportunities
-- Partner with Boom or Alt News for a guest fact-checker session
-- Create a WhatsApp bot for basic misinformation checking
-- Submit a policy brief to the university on digital literacy integration
+ 1. Research
+
+* Study types of misinformation:
+
+  * Satire
+  * Fabricated content
+  * Manipulated media
+* Frameworks used:
+
+  * SIFT (Stop, Investigate, Find, Trace)
+  * CRAAP Test
+  * UNESCO Media & Information Literacy (MIL)
+
+ 2. Survey
+
+* Baseline + Post-campaign survey
+* Measures:
+
+  * Misinformation awareness
+  * Fact-checking behavior
+  * Platform usage habits
+
+ 3. Awareness Campaign
+
+ 📱 Digital
+
+* Instagram reels (myth vs fact)
+* Informational posts & carousels
+* WhatsApp stickers
+
+ 🏫 Offline
+
+* Posters across campus
+* QR code linking to resources
+* Awareness booths
+
+ 4. Workshops
+
+ Workshop 1: Fact-Checking Tools
+
+* Reverse Image Search
+* Website credibility analysis
+* Tools: Google Lens, Snopes, BOOM
+
+ Workshop 2: Advanced Topics
+
+* Deepfake detection
+* WhatsApp misinformation
+* Emotional manipulation tactics
+
+ 5. Resource Guide
+
+Includes:
+
+* Fact-checking steps
+* Trusted websites
+* Common misinformation patterns
+* Quick verification checklist
+
+ 📅 Implementation Timeline
+
+| Week | Activity                           |
+| ---- | ---------------------------------- |
+| 1    | Research + Survey Design           |
+| 2    | Baseline Survey + Content Creation |
+| 3    | Campaign Launch + Workshop 1       |
+| 4    | Workshop 2 + Community Engagement  |
+| 5    | Resource Guide + Peer Training     |
+| 6    | Post Survey + Final Report         |
+
+ 📊 Impact Metrics
+
+* Campaign Reach: ≥ 1000 impressions
+* Workshop Participants: ≥ 100
+* Behavior Change: ≥ 40% improvement
+* Reduction in misinformation susceptibility
+* Peer Multipliers Trained: ≥ 10
+
+ 📦 Deliverables
+
+* Survey data (baseline & endline analysis)
+* Campaign materials (posters, reels, stickers)
+* Workshop guides
+* Fact-checking resource guide
+* Social media analytics report
+* Final project report
+
+ 🚀 Bonus Features
+
+* WhatsApp fact-checking bot
+* Collaboration with fact-checking organizations
+* Policy recommendation for digital literacy
+
+ 📈 Expected Outcomes
+
+* Improved awareness about misinformation
+* Increased use of fact-checking tools
+* Strong peer-led awareness network
+* Sustainable digital literacy practices
+
+📝 How to Use This Project
+
+1. Conduct the baseline survey
+2. Run the awareness campaign
+3. Organize workshops
+4. Publish the resource guide
+5. Conduct post-survey
+6. Analyze and document results
+
+
+
+📌 Conclusion
+
+This project provides a **practical, scalable solution** to tackle misinformation by combining education, engagement, and technology. It empowers young individuals to become **responsible digital citizens**.
+
