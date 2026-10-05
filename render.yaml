@@ -8,10 +8,6 @@ services:
     buildCommand: "pip install -r requirements.txt && alembic upgrade head"
     startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
     rootDir: backend
-    disk:
-      name: sqlite_data
-      mountPath: /var/lib/data
-      sizeGB: 1
     envVars:
       - key: PROJECT_NAME
         value: MediaShield
@@ -22,7 +18,7 @@ services:
       - key: ACCESS_TOKEN_EXPIRE_MINUTES
         value: 11520
       - key: DATABASE_URL
-        value: sqlite:////var/lib/data/sql_app.db
+        value: sqlite:///./sql_app.db
       - key: GEMINI_API_KEY
         sync: false # Set in Render dashboard
 
